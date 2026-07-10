@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Infrastructure/ProductManager.Infrastructure.csproj" />
+  <Project Path="ProductManagement.API/ProductManagement.API.csproj" />
+  <Project Path="ProductManagement.Core/ProductManagement.Core.csproj" />
+  <Project Path="ProductManager.WPF/ProductManager.WPF.csproj" />
+</Solution>
